@@ -22,7 +22,7 @@ O simulado **só termina quando todas as questões forem acertadas**.
 ## 🎯 Objetivos do Projeto
 
 - Reproduzir a **experiência cognitiva da prova AWS**
-- Forçar retenção real de conhecimento
+- Forçar retenção real de conhecimento x:
 - Eliminar o hábito de decorar respostas
 - Criar um simulador **simples, offline e extensível**
 
